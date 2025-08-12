@@ -1,0 +1,28 @@
+# Plugin management
+lazy-lock.json
+
+# Neovim runtime files
+**/.DS_Store
+*.tmp
+*.swp
+*.swo
+*~
+
+# Plugin data and cache
+plugin/
+after/plugin/
+
+# LSP and completion cache
+.luarc.json
+
+# Session files
+Session.vim
+.session
+
+# Undo history (if using local undo files)
+*.un~
+
+# macOS specific
+.DS_Store
+.AppleDouble
+.LSOverride
